@@ -1,0 +1,3 @@
+#showtooltip
+/cast [mod:alt,@player] [help,@mouseover] [help] Lesser Heal; [harm] [mod:ctrl] Smite
+# Replace with flash heal when available
